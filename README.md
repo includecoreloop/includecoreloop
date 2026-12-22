@@ -1,4 +1,4 @@
-### 🎮 Exploring Low-Level Game Dev
+### 🎮 Exploring Game Dev
 
 ---
 
@@ -13,7 +13,7 @@
 
 ### ⚙️ Topics & Interests
 
-`C / C++` • `System Architecture` • `ECS` • `Game Development` • `Open Source` • `SDL3`
+`C / C++` • `System Architecture` • `ECS` • `Game Development` • `Open Source` • `SDL3` • `Unity Engine` • `three.js`
 
 ---
 
