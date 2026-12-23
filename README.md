@@ -4,6 +4,7 @@
 
 ### 📦 Featured Repositories
 
+* **[fit-pieces-puzzle](https://github.com/includecoreloop/fit-pieces-puzzle)** — 2D geometric spatial-packing puzzle built with Three.js.
 * **[bitmask-operator](https://github.com/includecoreloop/bitmask-operator)** — 4-bit bitmask puzzle game built with Three.js.
 * **[sprite-animations](https://github.com/includecoreloop/sprite-animations)** — C++ / SDL3 / ECS sprite animations.
 * **[arpg-combat-demo](https://github.com/includecoreloop/arpg-combat-demo)** — C / ECS / Raylib 3D isometric ARPG combat system demo.
